@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carolaine Kaira - Manicure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Carolaine Kaira</div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#agendamento">Agendar</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER COM FOTO -->
+  <header class="header">
+    <img src="perfil.jpg" alt="Carolaine Kaira" class="perfil">
+    <h1>Carolaine Kaira</h1>
+    <p>Manicure profissional - atendimento sábados e domingos</p>
+  </header>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou apaixonada por unhas e beleza, trazendo sempre o melhor cuidado para minhas clientes.</p>
+  </section>
+
+  <!-- GALERIA COM CARROSSEL -->
+  <section class="galeria" id="galeria">
+    <h2>Galeria de trabalhos</h2>
+    <div class="carousel">
+      <div class="carousel-track">
+        <img src="WhatsApp Image 2025-09-30 at 14.08.53.jpeg" alt="Unha 1">
+        <img src="WhatsApp Image 2025-09-30 at 14.09.25.jpeg" alt="Unha 2">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.01.jpeg" alt="Unha 3">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.03.jpeg" alt="Unha 4">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.04.jpeg" alt="Unha 4">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.05.jpeg" alt="Unha 4">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.06.jpeg" alt="Unha 4">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.07.jpeg" alt="Unha 4">
+        <img src="WhatsApp Image 2025-09-30 at 14.13.08.jpeg" alt="Unha 4">
+      </div>
+      <button class="carousel-btn prev">&#10094;</button>
+      <button class="carousel-btn next">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE AGENDAMENTO -->
+  <section class="contato" id="agendamento">
+    <h2>Agende seu horário</h2>
+    <form id="agendarForm">
+      <input type="text" id="nome" placeholder="Nome completo" required>
+      <input type="tel" id="telefone" placeholder="Telefone" required>
+      <input type="date" id="data" required>
+      <input type="time" id="hora" required>
+      <button type="submit">Agendar</button>
+    </form>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <p>© 2025 Carolaine Kaira. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
